@@ -186,8 +186,8 @@ h1 {
 
 .carouselArt {
   padding: 20px;
-  aspect-ratio: 4 / 3;
-  overflow: hidden;
+  aspect-ratio: auto;
+  overflow: visible;
   position: relative;
   transition: width 0.65s cubic-bezier(0.22, 1, 0.36, 1);
 }
@@ -207,7 +207,7 @@ h1 {
   display: block;
   width: 100%;
   margin-inline: auto;
-  aspect-ratio: 2 / 1;
+  aspect-ratio: auto;
   background-color: var(--light-blue);
   transition: width 0.65s cubic-bezier(0.22, 1, 0.36, 1);
 }
