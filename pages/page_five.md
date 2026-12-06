@@ -32,10 +32,10 @@ The downside is though, that it would also create severe privacy degradation, ex
 
 ## References
 
-- https://www.nationalbanken.dk/en/news-and-knowledge/publications-and-speeches/analysis/2024/digital-payment-fraud-in-denmark 
+- [https://www.nationalbanken.dk/en/news-and-knowledge/publications-and-speeches/analysis/2024/digital-payment-fraud-in-denmark](https://www.nationalbanken.dk/en/news-and-knowledge/publications-and-speeches/analysis/2024/digital-payment-fraud-in-denmark)
 
-- https://www.fannews.dk/naar-mor-ringer-med-en-fremmed-stemme-saadan-sikrer-du-din-familie-mod-voice-cloning/
+- [https://www.fannews.dk/naar-mor-ringer-med-en-fremmed-stemme-saadan-sikrer-du-din-familie-mod-voice-cloning/](https://www.fannews.dk/naar-mor-ringer-med-en-fremmed-stemme-saadan-sikrer-du-din-familie-mod-voice-cloning/)
 
-- https://www.mitid.dk/en-gb/security/phishing/scam-calls/?language=en-gb 
+- [https://www.mitid.dk/en-gb/security/phishing/scam-calls/?language=en-gb](https://www.mitid.dk/en-gb/security/phishing/scam-calls/?language=en-gb)
 
-- https://dkr.dk/viden/digital-kriminalitet/digital-svindel 
+- [https://dkr.dk/viden/digital-kriminalitet/digital-svindel](https://dkr.dk/viden/digital-kriminalitet/digital-svindel)
