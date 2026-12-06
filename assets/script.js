@@ -3,6 +3,7 @@
 const articles = Array.from(document.getElementsByClassName("carouselArt"));
 const btnLeft = document.getElementById("carouselBtnLeft");
 const btnRight = document.getElementById("carouselBtnRight");
+const carouselMain = document.getElementById("carouselMain");
 const themeToggle = document.getElementById("themeToggle");
 
 const updateThemeToggle = () => {
@@ -38,6 +39,31 @@ const featureArt = (i) => {
   btnRight.classList.toggle("btnDisabled", btnRight.disabled);
 };
 
+const reserveCarouselHeight = () => {
+  const focusedArticle = artInFocus;
+  const originalTransitions = articles.map((art) => {
+    const image = art.querySelector("img");
+    const transitions = [art.style.transition, image.style.transition];
+    art.style.transition = "none";
+    image.style.transition = "none";
+    return transitions;
+  });
+  let maxHeight = 0;
+
+  carouselMain.style.minHeight = "0";
+  articles.forEach((art) => {
+    featureArt(art.dataset.artid);
+    maxHeight = Math.max(maxHeight, carouselMain.scrollHeight);
+  });
+  featureArt(focusedArticle);
+  articles.forEach((art, index) => {
+    const image = art.querySelector("img");
+    art.style.transition = originalTransitions[index][0];
+    image.style.transition = originalTransitions[index][1];
+  });
+  carouselMain.style.minHeight = `${maxHeight}px`;
+};
+
 const moveCarousel = (direction) => {
   const nextArticle = Number(artInFocus) + (direction === "next" ? 1 : -1);
   featureArt(nextArticle);
@@ -62,4 +88,12 @@ if (btnLeft && btnRight) {
   };
   const initialArticle = articles.find((art) => pageForArticle[art.dataset.artid] === document.body.id);
   featureArt(initialArticle?.dataset.artid || articles.find((art) => art.classList.contains("inFocusArt")).dataset.artid);
+  reserveCarouselHeight();
+
+  let resizeFrame;
+  window.addEventListener("resize", () => {
+    cancelAnimationFrame(resizeFrame);
+    resizeFrame = requestAnimationFrame(reserveCarouselHeight);
+  });
+  window.addEventListener("load", reserveCarouselHeight, { once: true });
 }

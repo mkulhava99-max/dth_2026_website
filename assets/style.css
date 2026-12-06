@@ -185,6 +185,8 @@ h1 {
 }
 
 .carouselArt {
+  box-sizing: border-box;
+  min-width: 0;
   padding: 20px;
   aspect-ratio: auto;
   overflow: visible;
@@ -335,7 +337,7 @@ main img {
 }
 
 .outOfFocusArt {
-  width: 15%;
+  width: 12.5%;
   font-weight: 100;
 }
 .outOfFocusArt h3 {
