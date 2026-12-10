@@ -2,7 +2,7 @@
 
 ## *AI voice cloning emergency scams in Denmark*
 
-Digital fraud in Denmark has dramatically changed as cybercriminals started adapting AI to one of the worlds most digitalized payment environments (nationalbanken.dk, 2024). Because platforms like MitID and Danske Netbank remain fairly resilient against direct hacking, the criminals rely on human nature to manipulate people into approving transactions themselves. One of the manifestations of this trend is the AI voice cloning emergency scam, also known as “barn i nød” or “Hej mamma/pappa” crisis call (fannews.dk, 2026).
+Digital fraud in Denmark has dramatically changed as cybercriminals started adapting AI to one of the worlds most digitalized payment environments (nationalbanken.dk, 2024). Because platforms like MitID and Danske Netbank remain fairly resilient against direct hacking, the criminals rely on human nature to manipulate people into approving transactions themselves. One of the manifestations of this trend is the AI voice cloning emergency scam, also known as “barn i nød” crisis call (fannews.dk, 2026).
 
 ### What is the scam?
 
