@@ -319,6 +319,12 @@ footer {
 /* markdown content */
 
 /* the resets at the top remove link colours and bullets everywhere, so we give them back inside main */
+
+#content {
+  max-width: 65ch;
+  margin-inline: auto;
+}
+
 main a {
   color: var(--blue);
   text-decoration: underline;
